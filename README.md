@@ -2,12 +2,12 @@
 
 為《戰艦世界》玩家打造的 Windows 繁體中文工具，整合亞服戰績查詢、目前戰局資訊、RP 回放與影片匯出，以及艦艇資料與配裝分析。
 
-**目前正式版為 V1.4.1**，Beta 版為 **V1.5.0-beta**。
+**目前正式版為 V1.4.2**，Beta 版為 **V1.5.0-beta.1**。
 
 ## 下載
 
-- **正式版 V1.4.1**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.4.1/animal-research-projects-v1.4.1-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.4.1)
-- **Beta 版 V1.5.0-beta**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.0-beta/animal-research-projects-v1.5.0-beta-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.0-beta)
+- **正式版 V1.4.2**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.4.2/animal-research-projects-v1.4.2-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.4.2)
+- **Beta 版 V1.5.0-beta.1**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.0-beta.1/animal-research-projects-v1.5.0-beta.1-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.0-beta.1)
 
 已有 V1.4.1 或以上版本的玩家可在「設定」→「版本更新」選擇「正式版」或「Beta 版」。切換後會立即檢查該通道。使用 Beta 版時，若選擇的正式版較舊，可下載正式版 ZIP 並解壓到另一個資料夾。
 
@@ -22,7 +22,8 @@
 ## 安裝與更新
 
 - **安裝版**：執行下載的 Setup，依畫面指示安裝。更新時會保留原安裝位置、設定與紀錄。
-- **程式內更新**　從 V1.3.1 或更早版本使用程式內更新時，請依舊版提示關閉遊戲一次。若要讓遊戲繼續執行，可先關閉小幫手，再執行新版安裝檔，沿用原安裝位置。
+- **一鍵更新**　從 V1.4.2 正式版或 V1.5 Beta.1 安裝版起，發現新版或正在背景下載時，按一次「更新並重新開啟」即可。下載與驗證完成後，小幫手會自動安裝並重開。若下載失敗，按「重試更新並重新開啟」即可接續。
+- **舊版升級**　若舊安裝器已停在「準備安裝程式」，請取消該次安裝，關閉小幫手，再執行上方所選通道的新版安裝檔。從 V1.3.1 或更早版本使用程式內更新時，請依舊版提示關閉遊戲一次。若要讓遊戲繼續執行，可先關閉小幫手，再執行新版安裝檔，沿用原安裝位置。
 - **ZIP 版**：完整解壓縮後，開啟 `戰艦世界小幫手.exe`，並保留同資料夾內的其他檔案。更新前先關閉程式，手動更新程式檔時保留自己的完整 `data` 資料夾。
 - 備份設定與紀錄時，先關閉程式，再複製程式資料夾內的完整 `data`。
 
