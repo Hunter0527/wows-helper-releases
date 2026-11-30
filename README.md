@@ -2,18 +2,14 @@
 
 為《戰艦世界》玩家打造的 Windows 繁體中文工具，整合亞服戰績查詢、目前戰局資訊、RP 回放與影片匯出，以及艦艇資料與配裝分析。
 
-**目前正式版：V1.4.0** · [查看版本說明](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.4.0)
+**目前正式版為 V1.4.1**，Beta 版為 **V1.5.0-beta**。
 
 ## 下載
 
-- [下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.4.0/animal-research-projects-v1.4.0-Windows-x64-Setup.exe)
+- **正式版 V1.4.1**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.4.1/animal-research-projects-v1.4.1-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.4.1)
+- **Beta 版 V1.5.0-beta**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.0-beta/animal-research-projects-v1.5.0-beta-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.0-beta)
 
-## V1.4.0 更新重點
-
-- 從 V1.4.0 起，遊戲執行中也能更新小幫手。按「更新並重新開啟」後，程式會完成下載驗證，等戰績與 RP 寫入後，只重啟小幫手。
-- 目前戰局新增開場勝率估計與本機紀錄，非隨機模式會標示為實驗性估計，可在設定調整收集時間與紀錄選項。
-- 裝甲檢視可點選板組查看部位與厚度、隱藏外板檢查內層，並保留顯示偏好。
-- 彈道比較可查看 0.1 至 40 公里的飛行時間與穿深。散布範圍依艦砲原始射程顯示。
+已有 V1.4.1 或以上版本的玩家可在「設定」→「版本更新」選擇「正式版」或「Beta 版」。切換後會立即檢查該通道。使用 Beta 版時，若選擇的正式版較舊，可下載正式版 ZIP 並解壓到另一個資料夾。
 
 ## 主要功能
 
@@ -26,7 +22,7 @@
 ## 安裝與更新
 
 - **安裝版**：執行下載的 Setup，依畫面指示安裝。更新時會保留原安裝位置、設定與紀錄。
-- **程式內更新**　從 V1.3.1 或更早版本使用程式內更新時，請依舊版提示關閉遊戲一次。若要讓遊戲繼續執行，可先關閉小幫手，再執行 V1.4.0 安裝檔，沿用原安裝位置。
+- **程式內更新**　從 V1.3.1 或更早版本使用程式內更新時，請依舊版提示關閉遊戲一次。若要讓遊戲繼續執行，可先關閉小幫手，再執行新版安裝檔，沿用原安裝位置。
 - **ZIP 版**：完整解壓縮後，開啟 `戰艦世界小幫手.exe`，並保留同資料夾內的其他檔案。更新前先關閉程式，手動更新程式檔時保留自己的完整 `data` 資料夾。
 - 備份設定與紀錄時，先關閉程式，再複製程式資料夾內的完整 `data`。
 
