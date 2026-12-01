@@ -2,16 +2,16 @@
 
 為《戰艦世界》玩家打造的 Windows 繁體中文工具，整合亞服戰績查詢、目前戰局資訊、RP 回放與影片匯出，以及艦艇資料與配裝分析。
 
-**目前正式版為 V1.4.2**，Beta 版為 **V1.5.0-beta.3**。
+**目前正式版為 V1.4.2**，Beta 版為 **V1.5.0-beta.4**。
 
 ## 下載
 
 - **正式版 V1.4.2**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.4.2/animal-research-projects-v1.4.2-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.4.2)
-- **Beta 版 V1.5.0-beta.3**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.0-beta.3/animal-research-projects-v1.5.0-beta.3-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.0-beta.3)
+- **Beta 版 V1.5.0-beta.4**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.0-beta.4/animal-research-projects-v1.5.0-beta.4-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.0-beta.4)
 
 已有 V1.4.1 或以上版本的玩家可在「設定」→「版本更新」選擇「正式版」或「Beta 版」。切換後會立即檢查該通道。使用 Beta 版時，若選擇的正式版較舊，可下載正式版 ZIP 並解壓到另一個資料夾。
 
-Beta 版新增 iPhone 手機看板。電腦與 iPhone 連到同一個區域網路後，在小幫手的「目前戰局」啟用「手機看板」，用 iPhone 相機掃描 QR Code，即可用 Safari 查看雙方勝率與全場玩家。12 對 12 時，首屏會並排列出兩隊共 24 位玩家的艦艇、整體勝率與 PR。
+在電腦小幫手的「目前戰局」啟用「手機看板」，用同一區域網路的 iPhone 掃描 QR Code，即可在 Safari 一眼查看雙方玩家。直向時可一次切換全場的整體或本艦勝率與 PR，橫向空間足夠時會同時顯示四項。玩家名單下方的「模型預測」顯示目前哪一方勝率較高、使用的模型與本次判斷依據。
 
 在 Beta 版的「目前戰局」中，展開「勝率預測」卡片的「預測診斷」，可查看這次勝率使用的模型、戰況時間與輸入資料。改用 H33 備援模型或資料中斷時，面板會顯示已知原因。
 
