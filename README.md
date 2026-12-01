@@ -2,14 +2,16 @@
 
 為《戰艦世界》玩家打造的 Windows 繁體中文工具，整合亞服戰績查詢、目前戰局資訊、RP 回放與影片匯出，以及艦艇資料與配裝分析。
 
-**目前正式版為 V1.4.2**，Beta 版為 **V1.5.0-beta.1**。
+**目前正式版為 V1.4.2**，Beta 版為 **V1.5.0-beta.2**。
 
 ## 下載
 
 - **正式版 V1.4.2**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.4.2/animal-research-projects-v1.4.2-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.4.2)
-- **Beta 版 V1.5.0-beta.1**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.0-beta.1/animal-research-projects-v1.5.0-beta.1-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.0-beta.1)
+- **Beta 版 V1.5.0-beta.2**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.0-beta.2/animal-research-projects-v1.5.0-beta.2-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.0-beta.2)
 
 已有 V1.4.1 或以上版本的玩家可在「設定」→「版本更新」選擇「正式版」或「Beta 版」。切換後會立即檢查該通道。使用 Beta 版時，若選擇的正式版較舊，可下載正式版 ZIP 並解壓到另一個資料夾。
+
+在 Beta 版的「目前戰局」中，展開「勝率預測」卡片的「預測診斷」，可查看這次勝率使用的模型、戰況時間與輸入資料。改用 H33 備援模型或資料中斷時，面板會顯示已知原因。
 
 ## 主要功能
 
