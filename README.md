@@ -2,11 +2,11 @@
 
 為《戰艦世界》玩家打造的 Windows 繁體中文工具，整合亞服戰績查詢、目前戰局資訊、RP 回放與影片匯出，以及艦艇資料與配裝分析。
 
-**目前正式版為 V1.4.2**，Beta 版為 **V1.5.0-beta.4**。
+**目前正式版為 V1.5.0**，Beta 版為 **V1.5.0-beta.4**。
 
 ## 下載
 
-- **正式版 V1.4.2**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.4.2/animal-research-projects-v1.4.2-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.4.2)
+- **正式版 V1.5.0**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.0/animal-research-projects-v1.5.0-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.0)
 - **Beta 版 V1.5.0-beta.4**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.0-beta.4/animal-research-projects-v1.5.0-beta.4-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.0-beta.4)
 
 已有 V1.4.1 或以上版本的玩家可在「設定」→「版本更新」選擇「正式版」或「Beta 版」。切換後會立即檢查該通道。使用 Beta 版時，若選擇的正式版較舊，可下載正式版 ZIP 並解壓到另一個資料夾。
