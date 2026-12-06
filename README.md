@@ -2,20 +2,20 @@
 
 為《戰艦世界》玩家打造的 Windows 繁體中文工具，整合亞服戰績查詢、目前戰局資訊、RP 回放與影片匯出，以及艦艇資料與配裝分析。
 
-目前提供 **V1.5.3 正式版**與 **V2.0 Beta.3**。
+目前提供 **V1.5.3 正式版**與 **V2.1 Beta**。
 
 ## 下載
 
 - **正式版 V1.5.3**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v1.5.3/animal-research-projects-v1.5.3-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v1.5.3)
-- **V2.0 Beta.3**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v2.0.0-beta.3/animal-research-projects-v2.0.0-beta.3-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v2.0.0-beta.3)
+- **V2.1 Beta**　[下載 Windows 安裝版](https://github.com/Hunter0527/wows-helper-releases/releases/download/v2.1.0-beta/animal-research-projects-v2.1.0-beta-Windows-x64-Setup.exe) · [版本說明與 ZIP](https://github.com/Hunter0527/wows-helper-releases/releases/tag/v2.1.0-beta)
 
 兩個版本內建《戰艦世界》15.11（build 13699633）的 1,229 艘艦艇資料與戰況解析欄位。開場即可辨識 Tywysog Cymru 等 11 艘先前缺少資料的艦艇，對局中可隨比分、血量與艦艇存活狀況更新勝率。若同一場曾因缺少艦艇資料而停算，小幫手可依已保存的開場資料重新估計，並標示「開場回算」。遊戲更新加入新船時，小幫手也會從本機遊戲補讀艦種與階級。
 
-安裝版可在「設定」→「版本更新」選擇更新通道。從 V2.0 Beta.3 切回正式版時，點選「正式版」，再按「切換至正式版 v1.5.3 並重新開啟」。安裝程式會沿用原安裝位置與玩家資料。還在使用 V2.0 Beta.2 或更舊 Beta 的玩家，也可以直接下載上方的正式版 Windows 安裝程式切換。
+安裝版可在「設定」→「版本更新」選擇更新通道。從 V2.1 Beta 切回正式版時，點選「正式版」，再按「切換至正式版 v1.5.3 並重新開啟」。安裝程式會沿用原安裝位置與玩家資料。還在使用 V2.0 Beta.2 或更舊 Beta 的玩家，也可以直接下載上方的正式版 Windows 安裝程式切換。
 
 在電腦小幫手的「目前戰局」啟用「手機看板」，用同一區域網路的 iPhone 掃描 QR Code，即可在 Safari 一眼查看雙方玩家。直向時可一次切換全場的整體或本艦勝率與 PR，橫向空間足夠時會同時顯示四項。玩家名單下方的「模型預測」顯示目前哪一方勝率較高、使用的模型與本次判斷依據。
 
-V2.0 Beta.3 支援隨機戰與排位戰的戰況勝率預測。開啟「設定」→「目前戰局・勝率預測」，按「安裝 R21b＋末段 R16 模型」即可自動下載並核對 30 個模型分件。下載量約 8.2 GB，首次安裝請在小幫手資料目錄所在磁碟預留 18 GB，安裝後模型約佔 9.3 GB。從先前的 V2.0 Beta 升級時，可直接沿用已安裝的模型。你可以在桌面「目前戰局」的預測診斷或手機看板查看實際使用的模型。
+V2.1 Beta 的隨機戰與排位戰戰況勝率模型採用逐通道 INT8 權重。更新後請開啟「設定」→「目前戰局・勝率預測」，按「安裝 R21b＋末段 R16（INT8）模型」。程式會下載並驗證 11 個分卷，合計約 3.2 GB，安裝後約佔 3.45 GB。首次安裝建議預留 7 GB 可用空間。
 
 ## 主要功能
 
