@@ -1,5 +1,5 @@
 {
   "key_id": "ed25519-ca172ffaf0c68ec3",
-  "payload": "{\"schema\":1,\"product\":\"wows-helper\",\"channel\":\"preview\",\"sequence\":18,\"published_at\":1796617279,\"expires_at\":1799295679,\"release\":{\"version\":\"2.1.0-beta.1\",\"numeric_version\":[2,1,0,201],\"notes\":\"在「RP 重播」或「設定」展開「貢獻 RP 給勝率模型」，可選擇分享現有及新錄製的完整對局，供訓練及驗證勝率與戰術模型。此功能預設關閉，可隨時停止。客戶端會取得專案簽署的收件狀態，服務開放後自動執行分段續傳與重複檔案核對。\\nBeta 沿用 V2.1 的 INT8 模型，既有模型可以繼續使用。\\n\",\"min_updater\":1,\"assets\":[{\"kind\":\"setup\",\"arch\":\"x86_64-pc-windows-msvc\",\"url\":\"https://github.com/Hunter0527/wows-helper-releases/releases/download/v2.1.0-beta.1/animal-research-projects-v2.1.0-beta.1-Windows-x64-Setup.exe\",\"sha256\":\"17fd2ff1fbe49c42df313839a07e8e34bb3b38a13e02bfb922dfd7d798a0ac27\",\"size\":91599360},{\"kind\":\"zip\",\"arch\":\"x86_64-pc-windows-msvc\",\"url\":\"https://github.com/Hunter0527/wows-helper-releases/releases/download/v2.1.0-beta.1/animal-research-projects-v2.1.0-beta.1-Windows-x64.zip\",\"sha256\":\"73f3e630f4e640dae15a1603ed4f6d5a922fb0c3e1953fd0b265baa8e2bf6598\",\"size\":138351917}]}}",
-  "signature": "25e5fc4881513364c07553f2a48c06899ad663755fbc9d480fcf4a09532432751d1621b230134504e60cfc4ac4bce57643fae997b34248619f58f70e7e3d1103"
+  "payload": "{\"schema\":1,\"product\":\"wows-helper\",\"channel\":\"preview\",\"sequence\":19,\"published_at\":1796661966,\"expires_at\":1799340366,\"release\":null}",
+  "signature": "ef1457c6f31220482d842496de5519fe4f96197c51dce803e4e16b342d7f970cdd568cdfbde3135381d7762ac71e3750ebbde006be89fbce7fd7f8ad62820308"
 }
