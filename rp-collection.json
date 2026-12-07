@@ -1,0 +1,5 @@
+{
+  "key_id": "ed25519-ca172ffaf0c68ec3",
+  "payload": "{\"product\":\"wows-helper-rp-collection\",\"schema\":1,\"endpoint\":null}",
+  "signature": "9a2b1226dfe0d7a3931efea34660c14523b52cb2d40a1669f625aec230428103eaff356eaebab0ec9df31bce249103436163dfa30b05da877c7c223388e3f00f"
+}
